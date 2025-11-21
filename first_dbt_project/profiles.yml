@@ -1,0 +1,23 @@
+first_dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_project_dev
+      host: dbc-c913ad33-9ce8.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/3c1ba85e56184ca6
+      schema: default
+      threads: 1
+      token: dapi62db8147ab1d55f835300f0b78485457
+      type: databricks
+  target: dev
+user_project:
+  outputs:
+    dev:
+      dbname: postgres
+      host: localhost
+      pass: sqladmin
+      port: 5432
+      schema: public
+      threads: 4
+      type: postgres
+      user: postgres
+  target: dev
